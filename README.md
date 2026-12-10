@@ -1,12 +1,41 @@
-# Fragcut
+<p align="center">
+  <img src="images/banner.png" alt="Fragcut – Kills finden. Clips schneiden. Fertig." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Ali-C313/Fragcut-Download/releases/latest/download/Fragcut-Setup.msi">
+    <img src="https://img.shields.io/badge/Download-Fragcut--Setup.msi-2F8CFF?style=for-the-badge&logo=windows&logoColor=white" alt="Fragcut herunterladen">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/v/release/Ali-C313/Fragcut-Download?style=flat-square&color=2F8CFF&label=Version" alt="Version">
+  <img src="https://img.shields.io/github/downloads/Ali-C313/Fragcut-Download/total?style=flat-square&color=2F8CFF&label=Downloads" alt="Downloads">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2F8CFF?style=flat-square" alt="Windows">
+  <img src="https://img.shields.io/badge/läuft-lokal%20auf%20deinem%20PC-2F8CFF?style=flat-square" alt="Lokal">
+</p>
 
 **Fragcut** schneidet aus deinen Gameplay-Aufnahmen automatisch die Kill-Clips heraus.
 Du wählst ein Video, Fragcut sucht die Kills, und du exportierst jeden Kill als kurzen Clip:
-standardmäßig 10 Sekunden davor und 5 Sekunden danach, also 15 Sekunden lang.
+standardmäßig **10 Sekunden davor** und **5 Sekunden danach**, also 15 Sekunden lang.
 
 Alles läuft **lokal auf deinem PC**. Deine Videos werden nirgendwo hochgeladen.
 
-Gebaut von **ali.dev** · läuft nur unter **Windows 10 und 11**.
+<p align="center">
+  <img src="images/steps.png" alt="Video wählen, Kills finden, Clips exportieren" width="100%">
+</p>
+
+---
+
+## Download und Installation
+
+**[Fragcut-Setup.msi herunterladen](https://github.com/Ali-C313/Fragcut-Download/releases/latest/download/Fragcut-Setup.msi)** (ein Klick, der Download startet sofort). Alle Versionen findest du unter [Releases](https://github.com/Ali-C313/Fragcut-Download/releases).
+
+Die ausführliche Anleitung steht in **[installation.md](installation.md)**. Kurz:
+
+1. Lade `Fragcut-Setup.msi` herunter und starte sie.
+2. Wenn Windows **„Der Computer wurde durch Windows geschützt“** zeigt: **Weitere Informationen → Trotzdem ausführen**.
+3. Folge dem Installationsassistenten und starte Fragcut über das Startmenü.
 
 ---
 
@@ -15,31 +44,26 @@ Gebaut von **ali.dev** · läuft nur unter **Windows 10 und 11**.
 - Automatische Kill-Erkennung über den QR-Marker (Kills über das Fadenkreuz sind noch in Bearbeitung)
 - Einstellbarer Erkennungsbereich direkt im Videobild
 - Einstellbare Empfindlichkeit, Vorlauf und Nachlauf, dazu eigene Presets
-- Mediathek für Importvideos und exportierte Clips mit Vorschau, Löschen (in den Papierkorb) und Öffnen im Kill Finder
+- Mediathek mit Vorschau (mit Ton und Lautstärkeregler), Löschen in den Papierkorb und Öffnen im Kill Finder
 - Mehrere Importordner, ein Exportordner
 - Export als MP4 mit optionaler Größenbegrenzung (Standard: unter 20 MB), mit Bestätigung und Erfolgsmeldung
-- Clips lassen sich vor dem Export benennen, zum Beispiel `-1 (Wer/Wenn)`
-- Programmfarbe einstellbar, das Fenster-Icon passt sich an
-- Einstellungen und Ordner werden gespeichert
+- Clips lassen sich vor dem Export benennen, zum Beispiel `-1 Omerta`
+- Programmfarbe und App-Icon einstellbar
+- **Automatische Updates**: Fragcut meldet sich beim Start, wenn eine neue Version da ist
+- **Feedback aus der App**: Bugs melden, Ideen und Fragen direkt an den Entwickler
 
 ---
 
-## Installation
+## Updates
 
-1. Öffne die **Releases**-Seite dieses Projekts (rechts auf der Startseite) und lade die neueste Datei `Fragcut-x.y.z.msi` herunter.
-2. Starte die Datei mit einem Doppelklick.
-3. Wenn Windows meldet **„Der Computer wurde durch Windows geschützt“**, klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen**.
-   Das passiert, weil die App nicht mit einem bezahlten Zertifikat signiert ist. Das ist normal.
-4. Folge dem Installationsassistenten. Du kannst den Installationsordner selbst wählen. Es sind keine Administratorrechte nötig.
-5. Starte Fragcut über das Startmenü oder die Desktop-Verknüpfung.
+Fragcut sucht beim Start nach einer neuen Version. Wenn es eine gibt, erscheint oben ein Hinweis mit **Jetzt aktualisieren**. Ein Klick lädt die neue Version und startet die Installation. Fragcut schließt sich dabei, danach öffnest du es wieder. Deine Einstellungen bleiben erhalten.
+Abschalten oder von Hand prüfen kannst du es unter **Einstellungen → Updates**.
 
-### Update
+---
 
-Lade die neue MSI-Datei herunter und starte sie. Die alte Version wird ersetzt, deine Einstellungen bleiben erhalten.
+## Bugs melden und Feedback
 
-### Deinstallation
-
-Windows-Einstellungen → Apps → Installierte Apps → Fragcut → Deinstallieren.
+Etwas funktioniert nicht oder du hast eine Idee? Öffne in Fragcut links unten **Feedback**, wähle Bug, Idee oder Frage und schreib, was los ist. Die Nachricht kommt direkt beim Entwickler an. Alternativ kannst du hier auf GitHub ein [Issue eröffnen](https://github.com/Ali-C313/Fragcut-Download/issues/new) (öffentlich sichtbar).
 
 ---
 
@@ -57,13 +81,12 @@ Das musst du nur einmal machen.
 ## Erste Schritte
 
 1. Öffne **Einstellungen** und klicke bei **Importordner** auf **+ Ordner hinzufügen**.
-   Wähle den Ordner, in dem deine Aufnahmen liegen. Klicke dich in den Ordner und dann auf **Diesen Ordner verwenden**.
+   Klicke dich in den Ordner mit deinen Aufnahmen und dann auf **Diesen Ordner verwenden**.
 2. Wähle bei **Exportordner** den Ordner, in dem die fertigen Clips landen sollen.
-3. Öffne die **Mediathek**. Dort siehst du deine Videos, das neueste steht oben.
-   Ein Klick auf das Bild öffnet eine Vorschau. Mit **Im Kill Finder öffnen** lädst du das Video.
+3. Öffne die **Mediathek**. Ein Klick auf ein Bild öffnet eine Vorschau, mit **Im Kill Finder öffnen** lädst du das Video.
 4. Im **Kill Finder** stellst du den **QR-Marker** ein (siehe unten) und klickst auf **Kills finden**.
 5. Die gefundenen Kills erscheinen rechts. Gib den Clips Namen, wähle aus und klicke auf **Clips exportieren**.
-   Bestätige im Fenster mit **Exportieren**. Danach erscheint die Erfolgsmeldung, und mit **Fertig** geht es zurück zum Start.
+   Bestätige im Fenster mit **Exportieren**. Mit **Fertig** geht es danach zurück zum Start.
 
 ---
 
@@ -72,23 +95,17 @@ Das musst du nur einmal machen.
 Fragcut erkennt Kills am Marker, den dein Server im Bild einblendet (der QR- oder Barcode-Marker unten in der Bildmitte).
 
 1. Ziehe den Playhead an eine Stelle, an der der Marker sichtbar ist.
-2. Lege das **Viereck** um den Marker. Du kannst es mit der Maus verschieben und an der Ecke unten rechts vergrößern.
+2. Lege das **Viereck** um den Marker. Du kannst es verschieben und an der Ecke unten rechts vergrößern.
 3. Klicke auf **Marker testen**. Es sollte **„Marker erkannt“** erscheinen.
 4. Ein Bild ohne Marker sollte **„Kein Code im Bereich gefunden“** zeigen.
 5. Dann **Kills finden**.
 
-Der Bereich wird gespeichert.
-
 ---
 
-## Tipps
+## Download überprüfen
 
-- **Zu viele Clips?** Mache das Viereck kleiner und genauer.
-- **Kills fehlen?** Das Viereck größer ziehen oder die Empfindlichkeit erhöhen.
-- **Pause:** Die Analyse lässt sich pausieren und stoppen.
-- **Von vorn:** Mit dem Pfeil im Player spielst du das Video von Anfang an ab.
-- **Video schließen:** Mit dem ✕ im Player entfernst du das Video wieder aus dem Kill Finder.
-- Die Wiedergabe im Programm hat **keinen Ton**.
+Du kannst prüfen, ob deine Datei genau die ist, die veröffentlicht wurde. Das sagt nichts über Schadsoftware aus, es zeigt nur, dass die Datei nicht verändert wurde.
+Mehr dazu steht in **[installation.md](installation.md#download-überprüfen)**.
 
 ---
 
@@ -100,14 +117,18 @@ Klicke auf „FFmpeg installieren“ oder gib `winget install Gyan.FFmpeg` in Po
 **Die Mediathek ist leer.**
 Prüfe in den Einstellungen, ob ein Importordner hinzugefügt ist. Fragcut sucht auch in Unterordnern.
 
-**Windows blockiert die Installation.**
-Siehe Installation, Schritt 3.
+**Windows oder mein Virenscanner meldet etwas.**
+Siehe [installation.md](installation.md#hinweis-zu-windows-defender-smartscreen). Schalte den Virenscanner nicht aus.
+
+**Das Update startet nicht.**
+Lade die neueste `Fragcut-Setup.msi` herunter und starte sie von Hand. Deine Einstellungen bleiben erhalten.
 
 ---
 
 ## Datenschutz
 
-Fragcut verarbeitet alle Videos ausschließlich lokal. Es werden keine Daten gesendet.
+Fragcut verarbeitet alle Videos ausschließlich lokal. Es werden keine Videos oder persönlichen Daten gesendet.
+Zwei Verbindungen ins Internet gibt es: die Suche nach Updates bei GitHub (abschaltbar unter Einstellungen → Updates) und das Feedback, **nur wenn du es selbst absendest**. Dabei geht nur dein Text, dein optionaler Kontakt und, wenn du es nicht abwählst, Fragcut-, Windows- und Java-Version mit.
 Einstellungen werden unter `%APPDATA%\Fragcut` gespeichert.
 
 ---
@@ -118,6 +139,7 @@ Einstellungen werden unter `%APPDATA%\Fragcut` gespeichert.
 - OpenCV (über JavaCV) · Apache License 2.0
 - JavaCV / JavaCPP · Apache License 2.0
 - ZXing · Apache License 2.0
+- JNA · Apache License 2.0 / LGPL
 - Kotlin und Compose Multiplatform · Apache License 2.0
 
 ---
