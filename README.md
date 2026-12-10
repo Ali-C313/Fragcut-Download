@@ -18,7 +18,7 @@ Gebaut von **ali.dev** · läuft nur unter **Windows 10 und 11**.
 - Mediathek für Importvideos und exportierte Clips mit Vorschau, Löschen (in den Papierkorb) und Öffnen im Kill Finder
 - Mehrere Importordner, ein Exportordner
 - Export als MP4 mit optionaler Größenbegrenzung (Standard: unter 20 MB), mit Bestätigung und Erfolgsmeldung
-- Clips lassen sich vor dem Export benennen, zum Beispiel `-1 Omerta`
+- Clips lassen sich vor dem Export benennen, zum Beispiel `-1 (Wer/Wenn)`
 - Programmfarbe einstellbar, das Fenster-Icon passt sich an
 - Einstellungen und Ordner werden gespeichert
 
