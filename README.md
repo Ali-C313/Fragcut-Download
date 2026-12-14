@@ -41,7 +41,7 @@ Die ausführliche Anleitung steht in **[installation.md](installation.md)**. Kur
 
 ## Funktionen
 
-- Automatische Kill-Erkennung über den QR-Marker (Kills über das Fadenkreuz sind noch in Bearbeitung)
+- Kill-Erkennung über den QR-Marker oder über das Kill-X im Fadenkreuz (**Beta**)
 - Einstellbarer Erkennungsbereich direkt im Videobild
 - Einstellbare Empfindlichkeit, Vorlauf und Nachlauf, dazu eigene Presets
 - Mediathek mit Vorschau (mit Ton und Lautstärkeregler), Löschen in den Papierkorb und Öffnen im Kill Finder
@@ -99,6 +99,18 @@ Fragcut erkennt Kills am Marker, den dein Server im Bild einblendet (der QR- ode
 3. Klicke auf **Marker testen**. Es sollte **„Marker erkannt“** erscheinen.
 4. Ein Bild ohne Marker sollte **„Kein Code im Bereich gefunden“** zeigen.
 5. Dann **Kills finden**.
+
+---
+
+## Fadenkreuz-Erkennung (Beta)
+
+Neben dem QR-Marker erkennt Fragcut Kills auch am **Kill-X im Fadenkreuz**. Das ist neu und noch eine **Beta**.
+
+1. Wähle im Kill Finder unter **Erkennung** das **Fadenkreuz**.
+2. Wähle die **Farbe**, die du im Spiel für das Kill-X eingestellt hast. Mit der **Pipette** klickst du die Farbe direkt im Bild auf das X.
+3. Mit **Marker testen** prüfst du ein Bild mit Kill, dann **Kills finden**.
+
+Das Kill-X wird nur in der Bildmitte gesucht. Prüfe die gefundenen Clips vor dem Export. Wenn Kills fehlen oder falsche Clips entstehen, melde das bitte über **Feedback** in der App (**Bug melden**) und schreibe dazu, welche Farbe du eingestellt hast.
 
 ---
 
