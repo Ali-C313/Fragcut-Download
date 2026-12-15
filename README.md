@@ -42,6 +42,7 @@ Die ausführliche Anleitung steht in **[installation.md](installation.md)**. Kur
 ## Funktionen
 
 - Kill-Erkennung über den QR-Marker oder über das Kill-X im Fadenkreuz (**Beta**)
+- **Aufnahme (Vorschau):** Oberfläche für die spätere Spielaufnahme mit Rückblick auf die letzten Minuten oder Daueraufnahme, Mikrofon und Spielton. Die Aufnahme selbst folgt mit einem späteren Update.
 - Einstellbarer Erkennungsbereich direkt im Videobild
 - Einstellbare Empfindlichkeit, Vorlauf und Nachlauf, dazu eigene Presets
 - Mediathek mit Vorschau (mit Ton und Lautstärkeregler), Löschen in den Papierkorb und Öffnen im Kill Finder
